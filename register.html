@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - RoomMatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>RoomMatch</h1>
+  </nav>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h2>Create Account</h2>
+      <p>Join RoomMatch and find your perfect roommate</p>
+
+      <form id="register-form">
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Rahul Sharma" />
+          <span class="error-msg" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="you@college.edu" />
+          <span class="error-msg" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+  <label>Password</label>
+  <input type="password" id="password" placeholder="••••••••" />
+  <span id="password-strength" class="strength-msg"></span>
+  <span class="error-msg" id="password-error"></span>
+</div>
+
+        <div class="form-group">
+          <label>Branch</label>
+          <select id="branch">
+            <option value="">Select Branch</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+            <option value="EE">EE</option>
+          </select>
+          <span class="error-msg" id="branch-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Year</label>
+          <select id="year">
+            <option value="">Select Year</option>
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+            <option value="4">4th Year</option>
+          </select>
+          <span class="error-msg" id="year-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="Male" /> Male</label>
+            <label><input type="radio" name="gender" value="Female" /> Female</label>
+            <label><input type="radio" name="gender" value="Other" /> Other</label>
+          </div>
+          <span class="error-msg" id="gender-error"></span>
+        </div>
+
+        <button class="btn btn-primary" style="width:100%" type="submit">
+          Register
+        </button>
+
+      </form>
+
+      <div class="auth-link">
+        Already have an account? <a href="login.html">Login here</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="success-card" style="display:none; padding: 40px 20px;">
+    <div class="auth-card" style="text-align:center; margin: 0 auto;">
+      <h2>🎉 Registered!</h2>
+      <p id="success-message" style="margin-top: 10px;"></p>
+      <a href="login.html" class="btn btn-primary" style="margin-top:24px; display:inline-block;">
+        Go to Login
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
